@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "donuttools",
+  "version": "1.0.0",
+  "name": "DonutTools",
+  "description": "Inventory value, price tooltips and balance for DonutSMP. Read-only, no automation. Not affiliated with DonutSMP.",
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.donuttools.DonutTools"] },
+  "depends": { "fabricloader": ">=0.19.3", "minecraft": "~26.2", "java": ">=25", "fabric-api": "*" }
+}
